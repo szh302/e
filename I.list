@@ -1,5 +1,37 @@
 # I
 
+# ===== Muse =====
+# --- 核心 4 域 ---
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,meta.ai
+# --- 扩展（产物 / 中继 / 想象）---
+DOMAIN-SUFFIX,museai.com
+DOMAIN-SUFFIX,ecto1.ai
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev
+DOMAIN,production.museai.com
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+DOMAIN,imagine.meta.com
+# --- 2026-12-15 新增 8 条 ---
+DOMAIN-SUFFIX,hatch.club
+DOMAIN,node.hatch.one
+DOMAIN,genai-hatch-realtime.facebook.com
+DOMAIN,meta-ai-realtime.facebook.com
+DOMAIN,shortwave.facebook.com
+DOMAIN,ar-genai.graph.meta.com
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,aidemos.meta.com
+# --- Meta AI / Llama 3 条 ---
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,llamameta.net
+DOMAIN-SUFFIX,atmeta.com
+# --- 社区出现过、作用未确认 2 条 ---
+DOMAIN,ep7.facebook.com
+DOMAIN-KEYWORD,muse-spark
+
 # ===== [01] OpenAI / ChatGPT =====
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,chatgpt.com
@@ -51,7 +83,34 @@ DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN-KEYWORD,poe
 DOMAIN-KEYWORD,cursor
 
-# ===== [09] Hugging Face（开源模型）=====
+# ===== [08] Hugging Face（开源模型）=====
 DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,hf.co
 DOMAIN-KEYWORD,huggingface
+
+# ===== OpenRouter =====
+DOMAIN-SUFFIX,openrouter.ai
+
+# ===== OpenCode =====
+DOMAIN-SUFFIX,opencode.ai
+DOMAIN-SUFFIX,models.dev
+
+# ===== Suno =====
+DOMAIN-SUFFIX,suno.com
+DOMAIN-SUFFIX,suno.ai
+
+# ===== Cloudflare =====
+DOMAIN,dash.cloudflare.com
+DOMAIN,api.cloudflare.com
+DOMAIN,developers.cloudflare.com
+DOMAIN,www.cloudflare.com
+DOMAIN-SUFFIX,workers.dev
+DOMAIN-SUFFIX,pages.dev
+DOMAIN-SUFFIX,cfargotunnel.com
+DOMAIN-SUFFIX,trycloudflare.com
+DOMAIN-SUFFIX,cloudflareaccess.com
+DOMAIN-SUFFIX,r2.dev
+DOMAIN,challenges.cloudflare.com
+DOMAIN,turnstile.cloudflare.com
+DOMAIN-SUFFIX,cloudflareinsights.com
+DOMAIN,static.cloudflareinsights.com
