@@ -12,12 +12,7 @@ DOMAIN-SUFFIX,local.loseremby.org
 DOMAIN-SUFFIX,www.yuntv.de
 DOMAIN-SUFFIX,xg.yuntv.de
 
-DOMAIN-SUFFIX,gy.emby.yun
-
 DOMAIN-SUFFIX,cf.wedg.top
-DOMAIN-SUFFIX,jp.wedg.top
-
-DOMAIN-SUFFIX,od.emby.fan
 
 DOMAIN-SUFFIX,lyezi.xyz
 DOMAIN-SUFFIX,yz.200036.xyz
@@ -34,10 +29,14 @@ DOMAIN-SUFFIX,ap-cn02.emby.bangumi.ca
 
 DOMAIN-SUFFIX,theluyuan.com
 
+DOMAIN-SUFFIX,cdn.bgp.yt
+DOMAIN-SUFFIX,cdn.am.in
+
+DOMAIN-SUFFIX,ciallo.party
+
+
+DOMAIN-SUFFIX,gy.emby.yun
+DOMAIN-SUFFIX,od.emby.fan
 DOMAIN-SUFFIX,101514.xyz
 DOMAIN-SUFFIX,707909.xyz
 DOMAIN-SUFFIX,ccyu.ccwu.cc
-
-DOMAIN-SUFFIX,cdn.bgp.yt
-
-DOMAIN-SUFFIX,ciallo.party
